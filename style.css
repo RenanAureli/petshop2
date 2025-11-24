@@ -1,0 +1,14 @@
+/* style.css - customizações simples */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+header img {
+  border-radius: 8px;
+}
+.carousel-caption h5 {
+  text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+}
+fieldset legend {
+  font-weight: 600;
+}
